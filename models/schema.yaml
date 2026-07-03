@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: testes
+    description: "Staging model for people data"
+
+    columns:
+      - name: name
+        description: "Person name"
+        tests:
+          - not_null
+
+      - name: age
+        description: "Person age"
+        tests:
+          - not_null
+
+
+      - name: age_group
+        description: "Adult or minor"
+        tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - Adulto
+                  - Menor

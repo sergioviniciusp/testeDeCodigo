@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: mart_inscritos
+    description: "Staging model for people data"
+
+    columns:
+      - name: age_range
+        description: "Age range"
+
+      - name: qtd_inscritos
+        description: "Adult or minor"

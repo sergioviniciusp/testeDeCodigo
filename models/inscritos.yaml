@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: inscritos
+    description: "Staging model for people data"
+
+    columns:
+      - name: name
+        description: "Person name"
+        tests:
+          - not_null
+
+      - name: age
+        description: "Person age"
+        tests:
+          - not_null
+
+      - name: age_range
+        description: "Age range"
+
+      - name: age_group
+        description: "Adult or minor"
